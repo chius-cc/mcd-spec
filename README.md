@@ -5,11 +5,11 @@
 点餐规格编译器。把预算、热量、忌口和优惠券编译成一份已经核过价的麦当劳购物车。
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/chius-me/mcd-spec/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-me/mcd-spec/actions)
+[![CI](https://github.com/chius-n/mcd-spec/actions/workflows/ci.yml/badge.svg)](https://github.com/chius-n/mcd-spec/actions)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776ab?logo=python&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-Compatible-brightgreen)
 
-[参赛声明](./CONTEST_DECLARATION.md) · [MCP 接入说明](./MCP_INTEGRATION.md) · [问题反馈](https://github.com/chius-me/mcd-spec/issues)
+[参赛声明](./CONTEST_DECLARATION.md) · [MCP 接入说明](./MCP_INTEGRATION.md) · [问题反馈](https://github.com/chius-n/mcd-spec/issues)
 
 </div>
 
@@ -28,7 +28,7 @@
 需要 Python 3.11 或更高版本，没有第三方依赖。
 
 ```bash
-git clone https://github.com/chius-me/mcd-spec.git
+git clone https://github.com/chius-n/mcd-spec.git
 cd mcd-spec
 ```
 
